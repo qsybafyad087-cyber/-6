@@ -1,0 +1,11 @@
+c:\users\pc\documents\visual studio 2015\Projects\WindowsApplication10\WindowsApplication10\bin\Debug\WindowsApplication10.exe.config
+C:\Users\pc\documents\visual studio 2015\Projects\WindowsApplication10\WindowsApplication10\bin\Debug\WindowsApplication10.exe
+C:\Users\pc\documents\visual studio 2015\Projects\WindowsApplication10\WindowsApplication10\bin\Debug\WindowsApplication10.pdb
+C:\Users\pc\documents\visual studio 2015\Projects\WindowsApplication10\WindowsApplication10\bin\Debug\WindowsApplication10.xml
+C:\Users\pc\documents\visual studio 2015\Projects\WindowsApplication10\WindowsApplication10\obj\Debug\WindowsApplication10.vbprojResolveAssemblyReference.cache
+C:\Users\pc\documents\visual studio 2015\Projects\WindowsApplication10\WindowsApplication10\obj\Debug\WindowsApplication10.Form1.resources
+C:\Users\pc\documents\visual studio 2015\Projects\WindowsApplication10\WindowsApplication10\obj\Debug\WindowsApplication10.Resources.resources
+C:\Users\pc\documents\visual studio 2015\Projects\WindowsApplication10\WindowsApplication10\obj\Debug\WindowsApplication10.vbproj.GenerateResource.Cache
+C:\Users\pc\documents\visual studio 2015\Projects\WindowsApplication10\WindowsApplication10\obj\Debug\WindowsApplication10.exe
+C:\Users\pc\documents\visual studio 2015\Projects\WindowsApplication10\WindowsApplication10\obj\Debug\WindowsApplication10.xml
+C:\Users\pc\documents\visual studio 2015\Projects\WindowsApplication10\WindowsApplication10\obj\Debug\WindowsApplication10.pdb
